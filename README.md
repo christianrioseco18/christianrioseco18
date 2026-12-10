@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Christian Rioseco Carrasco
 
-<!--
-**christianrioseco18/christianrioseco18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Analista Programador** egresado del Instituto Profesional Santo Tomás (Santiago, Chile).  
+🚀 Actualmente en búsqueda de mi **Práctica Profesional TI** (Desarrollo de Software, Android, Bases de Datos o Cloud).
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Stack Tecnológico
+- **Lenguajes:** Java, Python, SQL, JavaScript, HTML5, CSS3
+- **Móvil & Web:** Android Studio (Arquitectura MVVM), consumo de APIs REST
+- **Bases de Datos & Cloud:** MySQL, SQLite, Firebase (Auth, Firestore, Realtime DB), AWS (EC2, ALB, IAM, S3, EBS)
+- **Sistemas, IoT & Herramientas:** Linux CLI (Debian), Git/GitHub, Arduino UNO, VirtualBox, VS Code
+- **Gestión & ERP:** SAP (Logística y Despacho), Softland
+
+---
+
+### 📌 Proyectos Destacados
+- 🌡️ **TermoAlerta IoT:** Monitoreo ambiental en tiempo real con Arduino UNO, sensor DHT22, puente serial en Python, Firebase Realtime Database y app/dashboard.
+- 📦 **Operación Bodega:** App nativa Android (Java, MVVM, SQLite) para gestión CRUD de inventarios de bodega.
+- 🤰 **MamáSegura:** Prototipo Android de ficha digital de control prenatal (Java, MVVM, SQLite / Cloud Firestore).
+
+---
+
+### 📫 Contacto
+- 💼 **LinkedIn:** [Christian Rioseco Carrasco](https://www.linkedin.com/in/christian-rioseco-carrasco-b912aa238)
+- 📧 **Correo:** Christian.rioseco18@gmail.com
